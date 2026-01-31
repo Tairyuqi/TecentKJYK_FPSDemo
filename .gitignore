@@ -1,0 +1,21 @@
+# =========================
+# Unreal Engine
+# =========================
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# =========================
+# IDEs
+# =========================
+.idea/
+.vscode/
+.vs/
+
+# =========================
+# OS
+# =========================
+.DS_Store
+Thumbs.db
